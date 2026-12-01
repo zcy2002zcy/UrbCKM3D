@@ -141,18 +141,3 @@ Download links for the full dataset and the 5 GHz volumetric benchmark package w
 ## License
 
 The planned dataset release will use the [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) license.
-
----
-
-## Citation
-
-If you use **UrbCKM3D** or **Clearance3D** in your research, please cite our paper (details will be updated upon acceptance):
-
-```bibtex
-@article{UrbCKM3D_2026,
-  title   = {UrbCKM3D: A Multiband Three-Dimensional Channel Knowledge Map Dataset for Urban Low-Altitude Communications},
-  author  = {Anonymous Authors},
-  journal = {Journal of Electronics \& Information Technology},
-  year    = {2026}
-}
-```

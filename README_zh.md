@@ -139,18 +139,3 @@ r{场景编号}_t{基站编号}_h{高度编号}_f{频段编号}.{扩展名}
 ## 许可协议
 
 数据集计划按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 许可协议发布。
-
----
-
-## 引用方式
-
-如果 **UrbCKM3D** 数据集或 **Clearance3D** 模型对您的研究有帮助，请引用本论文（正式卷期与 DOI 将于录用后更新）：
-
-```bibtex
-@article{UrbCKM3D_2026,
-  title   = {UrbCKM3D：用于城市低空通信的多频段三维信道知识地图数据集},
-  author  = {Anonymous Authors},
-  journal = {电子与信息学报},
-  year    = {2026}
-}
-```
