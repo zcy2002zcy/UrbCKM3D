@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+*.npz
+*.pt
+*.pth
+*.safetensors
+runs/
+data/
