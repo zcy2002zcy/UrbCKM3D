@@ -134,7 +134,7 @@ Example: `pass_loss/npz/r201_t03_h02_f04.npz` denotes **Scene 201**, **Transmitt
 
 ## Download
 
-The UrbCKM3D dataset will be hosted in the [UrbCKM3D Dataset folder on Google Drive](https://drive.google.com/drive/folders/1-ajCs8oPLvUVqVxucPIUoEfyXkAQGxdx). The dataset is being prepared for upload and is not yet available for download.
+The UrbCKM3D dataset will be hosted in the [UrbCKM3D Dataset folder on Google Drive](https://drive.google.com/drive/folders/1-ajCs8oPLvUVqVxucPIUoEfyXkAQGxdx). The dataset is being uploaded. Files can be downloaded from this folder as soon as their uploads are complete.
 
 ---
 
