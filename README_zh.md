@@ -132,10 +132,16 @@ r{场景编号}_t{基站编号}_h{高度编号}_f{频段编号}.{扩展名}
 
 ## 数据获取
 
-完整数据集和 5 GHz 三维评测数据包的下载链接将在数据发布后补充。
+UrbCKM3D 数据集将存放在 [Google Drive 上的 UrbCKM3D Dataset 文件夹](https://drive.google.com/drive/folders/1-ajCs8oPLvUVqVxucPIUoEfyXkAQGxdx)。数据正在整理，暂未开放下载。
 
 ---
 
 ## 许可协议
 
 数据集计划按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 许可协议发布。
+
+---
+
+## 联系方式
+
+如对数据集或代码有疑问，请发送邮件至 [zhoucy@hnu.edu.cn](mailto:zhoucy@hnu.edu.cn)。

@@ -134,10 +134,16 @@ Example: `pass_loss/npz/r201_t03_h02_f04.npz` denotes **Scene 201**, **Transmitt
 
 ## Download
 
-Download links for the full dataset and the 5 GHz volumetric benchmark package will be added here when they become available.
+The UrbCKM3D dataset will be hosted in the [UrbCKM3D Dataset folder on Google Drive](https://drive.google.com/drive/folders/1-ajCs8oPLvUVqVxucPIUoEfyXkAQGxdx). The dataset is being prepared for upload and is not yet available for download.
 
 ---
 
 ## License
 
 The planned dataset release will use the [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) license.
+
+---
+
+## Contact
+
+For questions about the dataset or code, please email [zhoucy@hnu.edu.cn](mailto:zhoucy@hnu.edu.cn).
