@@ -132,7 +132,7 @@ r{场景编号}_t{基站编号}_h{高度编号}_f{频段编号}.{扩展名}
 
 ## 数据获取
 
-UrbCKM3D 数据集将存放在 [Google Drive 上的 UrbCKM3D Dataset 文件夹](https://drive.google.com/drive/folders/1-ajCs8oPLvUVqVxucPIUoEfyXkAQGxdx)。数据集正在上传，已上传完成的文件可直接下载。
+[在 Google Drive 下载 UrbCKM3D 数据集](https://drive.google.com/drive/folders/1-ajCs8oPLvUVqVxucPIUoEfyXkAQGxdx)。
 
 ---
 
